@@ -1,0 +1,6 @@
+{
+  "name": "Lật Kèo Xúc Xắc",
+  "description": "Board game tương tác trên iPad dành cho 2–4 người chơi với 2 viên xúc xắc thật ngoài đời, kết hợp Tài Xỉu, Xì Dách 15, Bầu Cua, Cờ Cá Ngựa, Gài Bom và các lá bài Lật Kèo bất ngờ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
